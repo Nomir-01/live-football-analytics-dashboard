@@ -22,8 +22,7 @@ The project demonstrates API integration, web-data extraction, tabular processin
 .
 ├── api_dashboard/       # API-Football implementation
 ├── scraper_dashboard/   # ESPN scraping implementation
-├── requirements.txt     # Combined Python dependencies
-└── Live-Football-Dashboard-using-API-Football.pptx
+└── requirements.txt     # Combined Python dependencies
 ```
 
 ## Installation
