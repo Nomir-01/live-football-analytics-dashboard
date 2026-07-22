@@ -9,5 +9,6 @@ __pycache__/
 .venv/
 venv/
 .streamlit/secrets.toml
+*.pptx
 .DS_Store
 Thumbs.db
