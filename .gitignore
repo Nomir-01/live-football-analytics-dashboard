@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+api_usage.json
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
